@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-20)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`0561c77`](https://github.com/stdlib-js/stdlib/commit/0561c771317344488271a4c202d1ba9029c4ea59) - **chore:** update package meta data [(#17706)](https://github.com/stdlib-js/stdlib/pull/17706) _(by stdlib-bot)_
 -   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - **feat:** add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068) _(by Shabareesh Shetty, Athan Reines, Aman Bhansali, Kaustubh Patange)_
 
 </details>
